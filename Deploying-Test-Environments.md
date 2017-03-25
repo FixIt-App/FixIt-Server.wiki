@@ -17,11 +17,17 @@ Gunicorn is a Python WSGI HTTP Server for UNIX. It's a pre-fork worker model. Th
 ### Running the server
 Runung the server is pretty simple
 `git clone <REPO_URL> fixit`
+
 `git checkout develop`
+
 `cd fixit`
+
 `virtualenv -p python3 venv`
+
 `source venv/bin/activate`
+
 `pip install -r requirements.txt`
+
 `gunicorn -w 15 -b 0.0.0.0:8000 fixit.wsgi -D --error-logfile server.log`
 
 This last command runs the server with 15 workers on any address port 8000 and sending the log to server.log
@@ -29,8 +35,11 @@ This last command runs the server with 15 workers on any address port 8000 and s
 ### Stopping the server and updating to new version
 
 `pkill gunicorn`
-`git pull origin develop` 
-`gunicorn -w 15 -b 0.0.0.0:8000 fixit.wsgi -D --error-logfile server.log` 
+
+`git pull origin develop`
+
+`gunicorn -w 15 -b 0.0.0.0:8000 fixit.wsgi -D --error-logfile server.log`
+
 
 ## Production
 
