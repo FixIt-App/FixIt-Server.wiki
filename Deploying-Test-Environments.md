@@ -2,7 +2,7 @@
 
 FixIt will have two main environments. One for testing (Alpha) and one for production (Prod). This document describes how to deploy and setup a new version in each one.
 
-## Alpha - Deployoment
+## Alpha - Deployment
 
 Because Alpha is used for development testing (develop branch), it runs Django in debug mode in order to make the deployments quickly. This means that it doesn't need a static files server (NGINX) and it doesn't use a fully managed RBDMS, it uses SQLite so there is no need to setup a DBServer.
 
