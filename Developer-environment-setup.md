@@ -48,7 +48,9 @@ Ya está listo para ejecutar el servidor de desarrollo.
 
 `python3 manage.py migrate`
 
-`python3 manage.py runserver 0.0.0.0:8000`
+`scripts/runserver.sh`
+
+`scripts/celery.sh`
 
 Y también se debe correr el worker de celery para las colas
 
