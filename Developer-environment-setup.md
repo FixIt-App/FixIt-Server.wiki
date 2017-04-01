@@ -32,7 +32,7 @@ Instalar Docker, se recomienda hacerlo desde el usaurio root, en caso de no tene
 
 Copiar la plantilla de variables de entorno al archivo fixit.env, es necesario llenar el valor de las variables. Pedir las credenciales a los administradores (David Calle o Alfredo Santamaría).
 
-`cp containers/setup.env.sh fixit.env`
+`cp containers/setup-env.sh fixit.env`
 
 Cargar las variables de entorno a todas las shells que se tengan abiertas
 
