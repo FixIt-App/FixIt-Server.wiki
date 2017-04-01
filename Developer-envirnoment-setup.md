@@ -50,6 +50,10 @@ Ya está listo para ejecutar el servidor de desarrollo.
 
 `python3 manage.py runserver 0.0.0.0:8000`
 
+Y también se debe correr el worker de celery para las colas
+
+`celery -A fixit worker -l debug`
+
 
 A partir de este momento puede ejecutar los contenedores de esta manera, NO debe volver a crearlos ya que perdería la información guardada.
 
