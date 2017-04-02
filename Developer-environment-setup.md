@@ -50,8 +50,6 @@ Ya está listo para ejecutar el servidor de desarrollo.
 
 `scripts/runserver.sh`
 
-`scripts/celery.sh`
-
 Y también se debe correr el worker de celery para las colas
 
 `celery -A fixit worker -l debug`
